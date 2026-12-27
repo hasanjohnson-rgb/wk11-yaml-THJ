@@ -23,7 +23,7 @@ jobs:
   deploy:
     name: "Pretend Deploy Stage"
     runs-on: ubuntu-24.04
-    needs: Check Stage
+    needs: check
 
     steps:
       - name: Say Hello
