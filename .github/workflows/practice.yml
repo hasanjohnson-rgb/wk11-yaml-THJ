@@ -27,7 +27,7 @@ jobs:
 
     steps:
       - name: Say Hello
-        run: echo "Status is ready"
+        run: echo Status: ready
 
       - name: Show Who Pushed
         run: echo "Pushed by ${{ github.actor }}"
