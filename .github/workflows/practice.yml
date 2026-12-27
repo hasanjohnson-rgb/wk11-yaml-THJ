@@ -3,7 +3,7 @@ name: YAML Practice
 on:
   push:
     branches:
-      - main
+      - mian
 
 permissions:
   contents: read
