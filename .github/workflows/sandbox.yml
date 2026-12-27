@@ -1,0 +1,22 @@
+name: Report Sandbox
+
+on:
+  push:
+    branches:
+      - yaml-test
+
+permissions:
+  contents: read
+
+jobs:
+  report:
+    name: "Report Stage"
+    runs-on: ubuntu-24.04
+
+    steps:
+      - name: Print Workflow Details
+        run: |
+          echo "Run number: $GITHUB_RUN_NUMBER"
+          echo "Branch: $GITHUB_REF_NAME"
+          echo "Pushed by: $GITHUB_ACTOR"
+          date -u
