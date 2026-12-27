@@ -10,7 +10,7 @@ permissions:
 
 jobs:
   check:
-    name: "Check Stage"
+    name: Check Stage #1
     runs-on: ubuntu-24.04
 
     steps:
