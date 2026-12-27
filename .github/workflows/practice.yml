@@ -1,0 +1,33 @@
+name: YAML Practice
+
+on:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: "Check Stage"
+    runs-on: ubuntu-24.04
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: List Files
+        run: ls -la
+
+  deploy:
+    name: "Pretend Deploy Stage"
+    runs-on: ubuntu-24.04
+    needs: check
+
+    steps:
+      - name: Say Hello
+        run: echo "Status is ready"
+
+      - name: Show Who Pushed
+        run: echo "Pushed by ${{ github.actor }}"
